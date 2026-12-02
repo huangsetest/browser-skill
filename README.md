@@ -26,9 +26,10 @@
 | [references/extraction.md](references/extraction.md) | 结构化提取 |
 | [references/step-and-cache.md](references/step-and-cache.md) | step / plan 与缓存 |
 | [references/recipes.md](references/recipes.md) | 通用流程模板 |
+| [references/proxy-setup.md](references/proxy-setup.md) | 代理打通：PAC 让 Chromium 走本地 xray、报错码诊断、Device Flow 建仓 |
 | [references/environment.md](references/environment.md) | 环境与设备 |
 | [references/help-and-recovery.md](references/help-and-recovery.md) | 人工介入与故障恢复 |
-| [references/video.md](references/references/video.md) | 录制 |
+| [references/video.md](references/video.md) | 录制 |
 
 ## 关键结论速查
 

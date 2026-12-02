@@ -25,7 +25,7 @@ Full parity: `bsk_session`, `bsk_page`, `bsk_inspect`, `bsk_interact`, `bsk_plan
 
 ## References
 
-[Coop](references/cooperation.md), [Debug](references/debugging.md), [Extract](references/extraction.md), [Tabs](references/tabs-and-profiles.md), [Interact](references/interaction-details.md), [Canvas](references/screenshots-and-canvas.md), [Video](references/video.md), [Files](references/files.md), [Recipes](references/recipes.md), [Env](references/environment.md), [Help](references/help-and-recovery.md), [即梦AI自动化](references/jimeng-automation.md), [元宝自动化](references/yuanbao-automation.md)
+[Coop](references/cooperation.md), [Debug](references/debugging.md), [Extract](references/extraction.md), [Tabs](references/tabs-and-profiles.md), [Interact](references/interaction-details.md), [Canvas](references/screenshots-and-canvas.md), [Video](references/video.md), [Files](references/files.md), [Recipes](references/recipes.md), [Env](references/environment.md), [Help](references/help-and-recovery.md), [即梦AI自动化](references/jimeng-automation.md), [元宝自动化](references/yuanbao-automation.md), [代理打通](references/proxy-setup.md)
 
 ## 夸克浏览器（PC 7.5.2 / Chromium 144）
 
